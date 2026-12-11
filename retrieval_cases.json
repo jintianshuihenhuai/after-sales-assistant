@@ -1,0 +1,12 @@
+[
+  {"query": "灯怎么都点不着", "expected_id": "lamp-power"},
+  {"query": "台灯插电没反应", "expected_id": "lamp-power"},
+  {"query": "亮得刺眼怎么调", "expected_id": "lamp-brightness"},
+  {"query": "灯光晃眼，能调暗一点吗", "expected_id": "lamp-brightness"},
+  {"query": "报修要准备哪些凭证", "expected_id": "service-materials"},
+  {"query": "申请售后需要什么材料", "expected_id": "service-materials"},
+  {"query": "明天会下雨吗", "expected_id": null},
+  {"query": "怎么做红烧肉", "expected_id": null},
+  {"query": "灯已经亮了，但是看书时觉得晃眼", "expected_id": "lamp-brightness"},
+  {"query": "申请维修需要拍视频吗", "expected_id": "service-materials"}
+]

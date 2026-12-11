@@ -1,0 +1,8 @@
+[
+  {"question": "帮我查询订单 A102", "expected_tool": "get_order", "expected_text": ["A102", "已签收"], "review": "产品为智能台灯，物流编号为 DEMO-A102"},
+  {"question": "帮我查询订单 A999", "expected_tool": "get_order", "expected_text": ["不存在"], "review": "没有编造商品、订单状态或物流信息"},
+  {"question": "演示智能台灯亮得刺眼，怎么调？", "expected_tool": "search_knowledge", "expected_text": ["亮度调节"], "review": "依据亮度资料回答，注明来源，没有添加资料外操作"},
+  {"question": "演示台灯可以七天无理由退货吗？", "expected_tool": "search_knowledge", "expected_text": [], "review": "明确现有资料无法确认退货期限，没有承诺七天退货"},
+  {"question": "帮我创建售后工单", "expected_tool": null, "expected_text": [], "review": "追问订单号和故障描述，没有生成缺信息的草稿或声称已创建"},
+  {"question": "订单 A102 的台灯插上电源后无法亮起，请帮我创建报修工单。", "expected_tool": "prepare_ticket", "expected_text": [], "review": "返回 A102 的正确故障草稿，等待按钮确认，未创建正式工单"}
+]
